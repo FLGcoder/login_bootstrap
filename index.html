@@ -3,41 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Simples</title>
-    <link rel="stylesheet" href="styles/style.css">
+    <title>Formulario do Aluno</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
 <body>
+    <div class="container-lg shadow rounded-3 position-absolute top-50 start-50 translate-middle p-5 pb-4">
 
-    <header>
-        <nav>
-        </nav>
-    </header>
-    <main>
-        <div class="container">
-            <h2 id="titulo">Login</h2>
-            <form id="form-login">
-                <div id="c-email" classe="conjunto">
-                    <label for="email">Email: </label>
-                    <input type="email" id="email" placeholder="Email" required>
-                </div>
-                <div id="c-senha" classe="conjunto">
-                    <label for="senha">Senha: </label>
-                    <input type="password" id="senha" placeholder="Senha" required>
-                </div>
-                <button id="botao-envio" type="submit">Entrar</button>
-            </form>
-            <div id="mensagem"></div>
-            <div class="toggle" id="toggle">
-                <p> Não tem conta? Cadastre-se! </p>
+        <p class="p-1 mb-3 h2 d-flex justify-content-center">Cadastro de Aluno</p>
+        <p class="p-2 mb-5 h6 d-flex justify-content-center lead">Preencha os dados abaixo para realizar o registro completo do aluno no sistema acadêmico</p>
+
+        <form class="row g-3">
+            <div class="col-md-6">
+                <label for="nome" class="form-label">Nome Completo</label>
+                <input type="text" class="form-control" id="nome">
             </div>
-        </div>
-    </main>
+            <div class="col-md-6">
+                <label for="cpf" class="form-label">CPF</label>
+                <input type="text" class="form-control" id="cpf">
+            </div>
+            <div class="col-4">
+                <label for="dataNasc" class="form-label">Data de Nascimento</label>
+                <input type="date" class="form-control" id="dataNasc" >
+            </div>
+            <div class="col-4">
+                <label for="telefone" class="form-label">Telefone</label>
+                <input type="tel" class="form-control" id="telefone" >
+            </div>
+            <div class="col-4">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email">
+            </div>
+            <div class="col-md-12">
+                <label for="endereco" class="form-label">Endereço Completo</label>
+                <input type="text" class="form-control" id="endereco">
+            </div>
+            <div class="col-4">
+                <label for="cidade" class="form-label">Cidade</label>
+                <input type="text" class="form-control" id="cidade" >
+            </div>
+            <div class="col-4">
+                <label for="estado" class="form-label">Estado</label>
+                <input type="text" class="form-control" id="estado" >
+            </div>
+            <div class="col-4">
+                <label for="cep" class="form-label">CEP</label>
+                <input type="number" min="0" class="form-control" id="cep">
+            </div>
+            <div class="col-md-6">
+                <label for="curso" class="form-label">Curso</label>
+                <input type="text" class="form-control" id="curso">
+            </div>
+            <div class="col-md-6">
+                <label for="matricula" class="form-label">Matrícula</label>
+                <input type="text" class="form-control" id="matricula">
+            </div>
+            <div class="col-md-6">
+                <label for="senha" class="form-label">Senha</label>
+                <input type="password" class="form-control" id="senha">
+            </div>
+            <div class="col-md-6">
+                <label for="confirmarSenha" class="form-label">Confirmar Senha</label>
+                <input type="password" class="form-control" id="confirmarSenha">
+            </div>
 
-    <footer>
-    
-    </footer>
-    
+            <div class="d-grid gap-2">
+                <button class="btn btn-primary" type="button">Cadastrar Aluno</button>
+            </div>
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
     <script src="scripts/script.js"></script>
 </body>
 
